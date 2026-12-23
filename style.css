@@ -1062,3 +1062,48 @@ body {
         padding: 20px 0;
     }
 }
+
+/* ===== Previous-version notice ===== */
+.old-version {
+    position: relative;
+    z-index: 101;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 24px;
+    padding: 12px 5%;
+    background-color: #06262b;
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.old-version a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 40px;
+    padding: 6px 18px;
+    border-radius: 20px;
+    background-color: aqua;
+    color: #06262b;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.old-version a:hover {
+    background-color: #fff;
+}
+
+.old-version a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+/* Sits below the notice, then sticks to the top; the negative margin keeps the original layout */
+.header {
+    position: sticky;
+    margin-bottom: -60px;
+}
